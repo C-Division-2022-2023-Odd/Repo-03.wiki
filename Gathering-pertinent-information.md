@@ -1,5 +1,5 @@
 |Team members name|Sl. no.|Electrical components|Mechanical components|Working principle|Functionalities|Link|
 |-|-|-|-|-|-|-|
-|Varshini. C. H|1||||||
-||2||||||
-||3||||||  
+|Varshini. C. H|1|Ac motor, controller, wires|Lifting fork, compound pulley, wire rope, guide column, inner column, caster wheels, bearings, limiter|Compound pulley mechanism|Forklift is used to lift, lower and move objects even of heavy weights|https://www.ijraset.com/research-paper/design-and-fabrication-of-electric-forklift|
+||2| Switch, dotted veroboard or coustomised pcb board, servo motor, NodMCU 1.0 ESP8266 Development Board|3D Printed arm, heard cardboard or acrylic Sheet, some nuts and bolts, female header, male header|The robotic arm is driven by gravitational and inertia forces of the counterweight mounted on links| Robotic arms can be used to automate the process of placing goods or products onto pallets|https://www.instructables.com/How-to-Make-Robotic-Arm-at-Home/|
+||3|Motor, wires, battery|Gears, cardboard body|Gear mechanism|The simple robotic arm picks and places objects from one place to another|https://youtu.be/IGZWXn5XuOM|
