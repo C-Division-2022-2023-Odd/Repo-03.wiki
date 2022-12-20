@@ -15,7 +15,12 @@ TEAM3 | Functions from User Perspective | Functions from Designer perspective
 ***
 ## 4.2 FUNCTION TREE
 ## 4.3 MORPHOLOGICAL CHART
-
+Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
+|-|-|-|-|-|-|
+1 | Sensing object | Infrared sensor | Proximity sensor | Ultrasonic sensor | Photoelectric sensor
+2 | Holding the object | Vaccum gripper | Forks | Magnetic gripper | Mechanical clamp
+3 | Transfering object | Crane | Robotic arm | Forklifter | Conveyor belt
+4 | Indicate process completion | Buzzer | LCD screen display | LED indicator | Speaker
 ## 4.4 GENERATED CONCEPTS 
 ### DESIGN 1:
 ### DESIGN 2:
