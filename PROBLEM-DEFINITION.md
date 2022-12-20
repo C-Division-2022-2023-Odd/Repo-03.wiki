@@ -66,9 +66,17 @@ Sl.No | Constraints
 08 | It must be built within 3 months.
 ###  PROBLEM DEFINITION VERSION 1.2
 ## 3.5 ESTABLISH FUNCTIONS
-Sl.No | Functions
--- | --
-01 | 
-02 | 
-03 | 
+Sl no.|Functions
+--|--
+01|To sense the object
+02|To hold the object
+03|To lift the object
+04|Detect weight of the object
+05|Detect the direction to move towards
+06|Detect any obstacles while moving
+07|To overcome obstacles
+08|To sense the destination
+09|To lower the object
+10|To release the object
+11|Indicate that the object is transfered
 ### PROBLEM DEFINITION VERSION 1.3
