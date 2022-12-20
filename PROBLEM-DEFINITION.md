@@ -52,6 +52,7 @@ Sl.No | Objectives
 08 | Machine should rechargeable. 
 ***
 ### PROBLEM DEFINITION VERSION 1.1
+Design a semi-automatic, material transferring machine. Which is able to transfer materials from one place to another. It should be portable, have wheels and be user friendly. It should be operated by smartphone and is rechargeable.
 
 ## 3.4 IDENTIFY CONSTRAINTS
 Sl.No | Constraints
@@ -65,6 +66,7 @@ Sl.No | Constraints
 07 | Duration of pickup and drop is 3 min.
 08 | It must be built within 3 months.
 ###  PROBLEM DEFINITION VERSION 1.2
+Design a semi-automatic, material transferring machine. Which is able to transfer materials from one place to another. It should be portable, have wheels and be user friendly. It should be operated by smartphone and is rechargeable. Machine shouldn't exceed 2kg weight and should be able to transfer one object at a time, budget should not exceed Rs. 5000 and it should work for 4 hours continuously on battery. It should be able to transfer all kinds of materials, of around 200g, covering up to 2 meters, in about 3 minutes.
 ## 3.5 ESTABLISH FUNCTIONS
 Sl no.|Functions
 --|--
@@ -80,3 +82,4 @@ Sl no.|Functions
 10|To release the object
 11|Indicate that the object is transfered
 ### PROBLEM DEFINITION VERSION 1.3
+Design a semi-automatic, material transferring machine. Which is able to transfer materials from one place to another. It should be portable, have wheels and be user friendly. It should be operated by smartphone and is rechargeable. Machine shouldn't exceed 2kg weight and should be able to transfer one object at a time, budget should not exceed Rs. 5000 and it should work for 4 hours continuously on battery. It should be able to transfer all kinds of materials, of around 200g, covering up to 2 meters, in about 3 minutes. The machine should indicate the user after the completion of object transferring and it should be able to detect and overcome any obstacles on its path.
