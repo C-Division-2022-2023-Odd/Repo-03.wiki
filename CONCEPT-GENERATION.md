@@ -14,8 +14,7 @@ TEAM3 | Functions from User Perspective | Functions from Designer perspective
 11 |   | Indicate that the object is transferred
 ***
 ## 4.2 FUNCTION TREE
-![WhatsApp Image 2022-12-20 at 21 07 51](https://user-images.githubusercontent.com/119511889/209071925-44a14cdd-db46-40b4-be81-4301afab68a9.jpg)
-
+![fun tree](https://user-images.githubusercontent.com/119511889/209102129-13c9a173-4c5d-4fd9-a74f-479e7c815980.png)
 ## 4.3 MORPHOLOGICAL CHART
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 |-|-|-|-|-|-|
