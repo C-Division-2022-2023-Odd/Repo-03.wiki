@@ -4,7 +4,7 @@ TEAM3 | Functions from User Perspective | Functions from Designer perspective
 1 | To transfer objects | To sense the object
 2 |   | To hold the object
 3 |   | To lift the object
-4 |   | Detect weight of the object
+4 |   | Detect the weight of the object
 5 |   | Detect the direction to move towards
 6 |   | Detect any obstacles while moving
 7 |   | To overcome obstacles
@@ -14,6 +14,8 @@ TEAM3 | Functions from User Perspective | Functions from Designer perspective
 11 |   | Indicate that the object is transferred
 ***
 ## 4.2 FUNCTION TREE
+
+
 ## 4.3 MORPHOLOGICAL CHART
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 |-|-|-|-|-|-|
