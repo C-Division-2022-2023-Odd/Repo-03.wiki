@@ -1,21 +1,21 @@
 
 ***
 # NEED STATEMENT:
-Material transfering bot: A need for transfering materials from one place to another using forklift.
+Material transferring bot: There is a need of transferring material in workshop from one place to another place.
 ***
 ## 3.1 Question and answer
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-  | Questions | Answers | Objective | Function | Constraint
+Sl. No. | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | What is the budget to build the machine? | 5000 rupees |   |   | yes
 2 | What's the maximum distance the machine can cover ? | 2 meters |   |   | yes
 3 | What should be the maximum weight of the machine? | 2kg |   |   | yes
 4 | Maximum weight the machine can pick? | 200g |   |   | yes
 5 | What shouid be the size of the machine? | Compact | yes |   |  
-6 | How many hours can the machine work? | 4 Hours |   |   | yes
+6 | How many hours can the machine work? | 2-3 Hours |   |   | yes
 7 | How many materials should the machine be able to transfer? | 1 |   |   | yes
 8 | The machine should be portable or fixed? | Portable | yes |   |  
 9 | Should the machine be controlled by smartphone? | Yes | yes |   |  
@@ -35,9 +35,9 @@ Material transfering bot: A need for transfering materials from one place to ano
 |Sl.No | Observation from Surveys | Requirements
 |-- | -- | --|
 |1. | Weight of Machine | It should be easy to carry and transportable|
-|2. | No of operations | The machine should work fine for at least 8 to 10 attempts|
+|2. | No of operations | The machine should work fine for at least 6 to 8 attempts|
 |3. | Cost | Machine should be built with minimum budget|
-|4. | Materials to be used | Materials used to build, must be non toxic and light weight|
+|4. | Materials to be used | Metal, acrylic sheet, foam board.|
 ***
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 Sl.No | Objectives
